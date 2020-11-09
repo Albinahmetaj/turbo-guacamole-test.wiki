@@ -1,3 +1,3 @@
 # Welcome to the turbo-guacamole-test wiki!
 
-Test..
+This is a test to create a Wiki
